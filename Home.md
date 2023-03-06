@@ -1,0 +1,1 @@
+File Comparer can be used instead of the fc.exe command to compare the files in two directories with each other. The main purpose is to only indicate which files differ rather than how.
